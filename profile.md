@@ -1,6 +1,6 @@
 # Personal Profile
 ## Name
-Saksha Shetty
+Shabeer
 ## Interests
 - Backend Development
 - Web Technologies
@@ -10,4 +10,7 @@ Saksha Shetty
 - Collaboration using pull requests
 - Backend fundamentals
 ## Fun Fact
-I enjoy learning while listening to music ��
+I enjoy learning while listening to music 
+## Hobbies
+- Coding small projects
+- Reading tech blogs
